@@ -33,6 +33,22 @@ One manifest describes both (proposed).
 
 ---
 
+## The glyphs, in 3D
+
+Every face of a bion is a glyph, and the glyph is the connector: **same glyph against same glyph; the glyph says what passes; the corners
+(the koins) carry the energy.** Each glyph, its meaning, its contacts, how it mates and what is decided: [`spec/GLYPHS.md`](spec/GLYPHS.md).
+Click an image to open the face in GitHub's 3D viewer.
+
+| [![ion](images/face-ion.png)](models/face-ion.stl) | [![trion](images/face-trion.png)](models/face-trion.stl) | [![portion](images/face-portion.png)](models/face-portion.stl) |
+|:---:|:---:|:---:|
+| ◬ **ion**: identity (proposed) | △ **trion**: movement (proposed) | ▣ **portion**: data (decided) |
+| [![tsoin](images/face-tsoin.png)](models/face-tsoin.stl) | [![wormion](images/face-wormion.png)](models/face-wormion.stl) | [![ploxion](images/face-ploxion.png)](models/face-ploxion.stl) |
+| ⧗ **tsoin**: what happened (decided) | ◎ **wormion**: what goes through (proposed) | ◇ **ploxion**: the app (decided) |
+| [![the bion of 64](images/bion-64.png)](models/bion-cadre.stl) | [![a bion with its glyphs](images/bion-glyphes-a.png)](models/bion-6-glyphes.step) | [![a USB bion](images/bion-usb-a.png)](models/koin-bloc-8.stl) |
+| the bion of 64: frame and folding faces | one bion, six glyph faces | the koins: one corner block, 4 diagonals |
+
+---
+
 ## Two rules
 
 1. **Compose, never rebuild.** Before writing a block, look for it: in the registry of bions, then in existing Rust crates. Write new
@@ -92,8 +108,11 @@ compatibility rules.
 bion/
 ├── README.md
 ├── LICENSE           MIT
-└── spec/
-    └── BION-v0.md    the bion specification: manifest, lifecycle, interface, glyphs, targets, compatibility
+├── spec/
+│   ├── BION-v0.md    the bion specification: manifest, lifecycle, interface, glyphs, targets, compatibility
+│   └── GLYPHS.md     each glyph of the bion: meaning, contacts, orientation, mating, reading a bion
+├── models/           the glyph faces, the frame and the koin block (.stl), the assemblies (.step, .sc)
+└── images/           renders of the faces and of the assembled bion
 ```
 
 ## Contributing

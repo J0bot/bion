@@ -162,6 +162,9 @@ Each input and output carries the glyph of what passes, taken from the bion stan
 [J0bot/cubion](https://github.com/J0bot/cubion/blob/main/docs/specs/BION-STANDARD.md). The rule is the same as on a face: **same glyph
 against same glyph**. An output can be wired to an input only if their glyphs match (the type and unit must match too).
 
+Each glyph, its shape, its meaning, its contacts on a face, its rotations, how it mates, and how to read a bion from its glyphs:
+[`GLYPHS.md`](GLYPHS.md), with a 3D model of every glyph face.
+
 | glyph | what passes | typical software port | status in the bion standard |
 |---|---|---|---|
 | `portion` | data | a value, a message, a stream of samples | decided |
@@ -170,7 +173,7 @@ against same glyph**. An output can be wired to an input only if their glyphs ma
 | `tsoin` | what happened | a log, a history, a recording to merge | decided |
 | `trion` | movement | a motor or servo command | (proposed) |
 | `ion` | identity | an owner, a key, a signature | (proposed) |
-| `wormion` | what goes through | radio to the outside, a rotating joint | (proposed) |
+| `wormion` | what goes through | radio to the outside, a rotating joint; or keys and secrets ([`GLYPHS.md` § 9](GLYPHS.md#9-wormion-what-goes-through)) | (proposed) |
 
 Using these glyphs in software ports is itself **(proposed)**. Most software bions only use `portion`.
 
